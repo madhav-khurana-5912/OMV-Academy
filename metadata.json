@@ -1,0 +1,7 @@
+{
+  "name": "OMV Academy Landing Page",
+  "description": "A high-converting, SEO-optimized landing website for OMV Academy, a premier coaching institute in Tagore Garden, New Delhi.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
